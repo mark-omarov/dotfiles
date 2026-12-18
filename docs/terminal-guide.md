@@ -291,12 +291,12 @@ gh extension install meiji163/gh-notify
 
 ## Sessionizer
 
-`Ctrl-f` auto-discovers git repos in `~/workspace` and standalone repos in `~` (like dotfiles).
+`Ctrl-f` auto-discovers git repos in `~/Work` and standalone repos in `~` (like dotfiles).
 
 Override search paths per machine in `~/.config/zsh/.zshrc.local`:
 
 ```bash
-export SESSIONIZER_DIRS="$HOME/workspace $HOME/work-projects"
+export SESSIONIZER_DIRS="$HOME/Work $HOME/work-projects"
 ```
 
 Set the Obsidian vault path for nvim Obsidian keymaps:

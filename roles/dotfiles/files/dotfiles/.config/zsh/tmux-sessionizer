@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 
 # Directories to search for projects (override in .zshrc.local)
-: ${SESSIONIZER_DIRS:="$HOME/workspace"}
+: ${SESSIONIZER_DIRS:="$HOME/Work"}
 
 switch_to() {
   local session_name="$1"
