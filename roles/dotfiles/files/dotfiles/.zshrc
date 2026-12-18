@@ -142,5 +142,8 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 # --- zoxide ---
 eval "$(zoxide init zsh --cmd cd)"
 
+# --- try ---
+command -v try >/dev/null && eval "$(try init ~/Work/tries)"
+
 
 export OPENCODE_DISABLE_CLAUDE_CODE_SKILLS=1
