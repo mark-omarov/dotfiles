@@ -93,15 +93,7 @@ lg() {
 }
 
 # --- tmux ---
-if [[ "$TERMINAL_EMULATOR" != "JetBrains-JediTerm" && "$TERM_PROGRAM" != "vscode" ]]; then
-  if [ -z "$TMUX" ]; then
-    if tmux has-session -t default 2>/dev/null; then
-      tmux attach-session -t default
-    else
-      tmux new-session -s default
-    fi
-  fi
-fi
+alias tmuxd='tmux new -A -s default'
 
 # --- tmux sessionizer ---
 function run_txs() {
