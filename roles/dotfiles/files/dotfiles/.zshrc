@@ -92,6 +92,9 @@ lg() {
   fi
 }
 
+# --- tmux ---
+alias tmuxd='tmux new -A -s default'
+
 # --- tmux sessionizer ---
 function run_txs() {
   ~/.config/zsh/tmux-sessionizer
